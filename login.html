@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <!-- tw-cdn -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- fontawesome cdn -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="./index.css">
+</head>
+
+<body class="min-h-screen bg-gradient-to-br from-blue-950 via-blue-800 to-blue-600 flex items-center justify-center">
+
+    <div class="bg-white w-[90%] sm:w-[420px] rounded-2xl shadow-2xl p-8">
+        <div class="flex justify-center">
+            <a href="./index.html"><div class=" bg-blue-500 text-white w-30 h-30 rounded-full flex items-center justify-center shadow-2xl ">
+                <i class="fa-solid fa-florin-sign text-4xl"></i>
+            </div></a>
+        </div>
+
+        <h1 class="text-4xl font-bold text-center text-blue-700 mt-5 mb-2">
+            Finzo
+        </h1>
+        
+        <div class="mt-5">
+            <h1 class="text-black font-semibold mb-2">
+                Account Number
+            </h1>
+            <div class="flex items-center border rounded-lg">
+                <span class="px-4 text-blue-800">
+                    <i class="fa-solid fa-user"></i>
+                </span>
+                <input id="accno2" type="text" placeholder="Enter account number" class="w-full p-3">
+            </div>
+        </div>
+
+        <div class="mt-4">
+            <h1 class="text-black font-semibold mb-2">
+                Password
+            </h1>
+            <div class="flex items-center border rounded-lg ">
+                <span class="px-4 text-blue-800">
+                    <i class="fa-solid fa-lock"></i>
+                </span>
+                <input id="pass2" type="password" placeholder="Enter password" class="w-full p-3">
+            </div>
+        </div>
+
+        <button onclick="login()" class="w-full mt-5 bg-blue-800 hover:bg-blue-500 text-white font-bold py-3 rounded-lg transition duration-300 flex items-center justify-center gap-2">
+            <i class="fa-solid fa-right-to-bracket"></i>
+            Login
+        </button>
+
+        <p class="text-center text-md text-gray-500 mt-6 ">
+            <a class="text-blue-600" href="#">Forgot Password </a>|
+            <a class="text-blue-600" href="./signup.html">Create Account</a>
+
+        </p>
+
+    </div>
+
+</body>
+<script src="./bank.js"></script>
+
+</html>
